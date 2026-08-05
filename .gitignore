@@ -1,0 +1,9 @@
+# SketchUp bridge runtime state
+sketchup_bridge/status.txt
+sketchup_bridge/commands/*.rb
+sketchup_bridge/processed/*.rb
+sketchup_bridge/failed/*.rb
+sketchup_bridge/logs/*.log
+sketchup_bridge/feedback/
+sketchup_bridge/live_sessions/
+sketchup_bridge/paused_commands/
